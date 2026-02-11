@@ -2,25 +2,18 @@
 
 Developed by **Aevov AI Technologies (aevov.ai)**.
 
-The AUF Intelligence Suite is the theoretical and validation foundation for cognitive pattern sharing and high-fidelity resonance over the Neural Web.
+The AUF Intelligence Suite is the "Brain" of the ecosystem, providing the theoretical foundation and cognitive pattern sharing logic for the Neural Web.
 
-## 🚀 Phase 3: Neural Bridge
-This suite enables Phase 3 of the cr8OS Foundation roadmap:
-- **NRT Middleman**: Implements **Neuroresonance Theory** for biological-to-digital pattern synchronization.
-- **Collective Resonance**: Peer-to-peer cognitive sharing over the AevIP mesh.
-- **Field Theory (AFT/QMT)**: Mathematical and experiential validation of the Afolabi field.
+## 🧠 Ecosystem Interplay
+
+The Intelligence Suite provides the "Source Code for Experience" that all other components rely on.
+
+- **Execution**: Cognitive patterns (AFT/QMT) are processed by the **Nara Engine** Universal Optimization layer.
+- **Mesh Synchronization**: Resonant patterns (NRT) are shared across nodes via the **Mesh SDK** using the `aevip-mesh` gossip protocol.
+- **Persistence**: Cognitive state and entanglement metadata are stored in the high-performance **QuantumFS** layer.
+- **Consumer**: The **Luci Browser** integrates these suites as the primary cognitive filter for its user interface.
 
 ## ⚖️ License: CC BY-NC-ND 4.0
-This research suite is released under the **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International** license. 
-
-- **Attribution**: Credit Aevov AI Technologies.
-- **Non-Commercial**: Research and validation use only. 
-- **No-Derivatives**: The core theory and algorithm structures must remain unified.
-
-## 📦 Contents
-- `neuroresonance`: Kuramoto oscillator synchronization.
-- `aevov-intelligence`: AFT and QMT validation stubs.
-- `neural-bridge`: Mesh synchronization for resonant patterns.
+This suite is strictly for research and validation. Commercial derivatives or modifications are not permitted without express approval from the cr8OS Foundation.
 
 © 2026 cr8OS Foundation / Babatope Jesse Afolabi. All Rights Reserved.
-Commercial Access: **licensing@cr8os.com** or **jesse@aevov.ai**
