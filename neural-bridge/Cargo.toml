@@ -1,0 +1,17 @@
+[package]
+name = "neural-bridge"
+version = "0.1.0"
+edition = "2021"
+authors = ["Aevov AI Technologies (aevov.ai)"]
+description = "Afolabi Unified Framework (AUF) - Collective Resonance Bridge"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1.35", features = ["full"] }
+anyhow = "1.0"
+log = "0.4"
+uuid = { version = "1.6", features = ["v4"] }
+chrono = { version = "0.4", features = ["serde"] }
+aevip-mesh = { path = "../aevip-mesh" }
+neuroresonance = { path = "../neuroresonance" }
