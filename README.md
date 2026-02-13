@@ -4,6 +4,8 @@ Developed by **Aevov AI Technologies (aevov.ai)**.
 
 The AUF Intelligence Suite is the "Brain" of the ecosystem, providing the theoretical foundation and cognitive pattern sharing logic for the Neural Web.
 
+This suite validates the Luci project : https://github.com/aevov/the-luci-project
+
 ## 🧠 Ecosystem Interplay
 
 The Intelligence Suite provides the "Source Code for Experience" that all other components rely on.
